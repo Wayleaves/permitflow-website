@@ -81,6 +81,14 @@ section.block{padding:72px 0}
 .steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
 .steps li{counter-increment:s}
 .steps li::before{content:counter(s);font:700 1.9rem var(--serif);color:#8a6d1d;display:block}
+.need-h{margin-top:56px}
+.need{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.need>div{border:1px solid var(--line);border-radius:10px;padding:24px 26px}
+.need ul{margin:8px 0 0 20px}
+.need li{margin-bottom:6px}
+.need p,.need-note{color:var(--soft)}
+.need p{margin-top:10px}
+.need-note{margin-top:18px}
 .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .tier{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column}
 .tier.main{border:2px solid var(--gold)}
@@ -114,7 +122,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:18px}
  .hero{padding:36px 0 44px}
  .hero .wrap,.two{grid-template-columns:1fr;gap:36px}
  .start{display:inline-flex;margin-bottom:18px}
- .services,.steps,.prices,.terms,.arts{grid-template-columns:1fr;gap:24px}
+ .services,.steps,.prices,.terms,.arts,.need{grid-template-columns:1fr;gap:24px}
  .arts{gap:0}
  section.block{padding:52px 0}
 }
@@ -191,7 +199,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:18px}
    <div class="done" id="done" tabindex="-1" hidden>
     <h2>Request received</h2>
     <p>We'll reply within 24 hours on business days. To get an exact quote sooner, email these to <a href="mailto:zwelethu@permitflow.co.za?subject=Documents%20for%20my%20quote">zwelethu@permitflow.co.za</a>:</p>
-    <ul><li>Layout or survey drawings</li><li>A short scope of work</li><li>Your planned start and end dates</li></ul>
+    <ul><li>Layout plan or locality plan</li><li>A short scope of work</li><li>Your planned start and end dates</li><li>For SANRAL, provincial roads, Transnet or Rand Water: detailed design drawings signed off by an accredited engineer</li></ul>
     <p>Don't have them yet? That's fine, we'll start from what you sent.</p>
    </div>
   </div>
@@ -231,12 +239,19 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:18px}
 <section class="block" id="process">
  <div class="wrap">
   <h2>How it works</h2>
-  <p class="intro">You send three things: detailed design drawings signed off by an accredited engineer, a scope of work and your programme. We do the rest.</p>
+  <p class="intro">You send us a few documents and we do the rest.</p>
   <ol class="steps">
    <li><h3>You get a quote</h3><p>We work out which authorities are involved and send a fixed price.</p></li>
    <li><h3>We submit</h3><p>We prepare each application and lodge it by email, portal or hand delivery, as that authority requires.</p></li>
    <li><h3>We follow up</h3><p>We chase each response, answer queries and send you the approvals with their conditions.</p></li>
   </ol>
+  <h2 class="need-h" id="documents">What we need from you</h2>
+  <p class="intro">It depends on who has to approve the work.</p>
+  <div class="need">
+   <div><h3>Municipal wayleave</h3><ul><li>Layout plan or locality plan</li><li>Scope of work</li><li>Programme with start and end dates</li></ul><p>No detailed design needed.</p></div>
+   <div><h3>SANRAL, provincial roads, Transnet or Rand Water</h3><ul><li>Detailed design drawings signed off by an accredited engineer</li><li>Scope of work</li><li>Programme with start and end dates</li></ul></div>
+  </div>
+  <p class="need-note">Not sure which one applies? Send us the site location and we'll tell you.</p>
  </div>
 </section>
 
@@ -254,7 +269,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:18px}
      <tr><td>Transnet railway lines</td><td>20 to 30</td></tr>
     </tbody>
    </table>
-   <p style="margin-top:16px"><strong>These times depend on your drawings.</strong> They apply once we have correct, detailed design drawings signed off by an accredited engineer.</p>
+   <p style="margin-top:16px"><strong>The clock starts once your documents are complete and correct.</strong> <a href="#documents">See what we need for each authority</a>.</p>
   </div>
   <div>
    <h2>Projects we've worked on</h2>
