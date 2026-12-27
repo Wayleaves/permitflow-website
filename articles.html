@@ -47,7 +47,7 @@
     /* ARTICLES GRID */
     .articles-wrap { max-width: 1100px; margin: 0 auto; padding: 60px 24px 80px; }
 
-    .articles-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 28px; }
+    .articles-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 28px; }
 
     .article-card { background: var(--white); border-radius: 12px; border: 1px solid #e2e8f0; overflow: hidden; transition: transform 0.2s, box-shadow 0.2s; display: flex; flex-direction: column; }
     .article-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(13,37,69,0.12); }
@@ -112,6 +112,24 @@
 
   <div class="articles-wrap">
     <div class="articles-grid">
+
+      <div class="article-card">
+        <div class="article-card-tag"><span class="ac-tag-label">Solar</span><span class="ac-tag-date">December 2026</span></div>
+        <div class="article-card-body"><h2>Do You Need to Register Your Solar System? SSEG Rules in Plain English</h2><p>Grid-connected solar of 100 kW or smaller must be registered with Eskom or your municipality. Here's what changed in November 2026, what it costs and what to submit.</p></div>
+        <div class="article-card-footer"><span class="ac-read-time">3 min read</span><a href="article-register-solar-system-sseg.html" class="ac-link">Read article <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      </div>
+
+      <div class="article-card">
+        <div class="article-card-tag"><span class="ac-tag-label">Fibre</span><span class="ac-tag-date">December 2026</span></div>
+        <div class="article-card-body"><h2>Why Wayleave Is Fibre’s Biggest Bottleneck, and What a Right-First-Time Application Looks Like</h2><p>Fibre operators say wayleaves can take six to twelve months in some metros. Here are the avoidable causes of delay and five steps to a right-first-time application.</p></div>
+        <div class="article-card-footer"><span class="ac-read-time">3 min read</span><a href="article-wayleave-fibre-bottleneck.html" class="ac-link">Read article <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      </div>
+
+      <div class="article-card">
+        <div class="article-card-tag"><span class="ac-tag-label">Industry</span><span class="ac-tag-date">December 2026</span></div>
+        <div class="article-card-body"><h2>What the 2015–19 Fibre Boom Taught Us About Wayleave</h2><p>The 2015 to 2019 fibre boom was the busiest time in South African wayleaves. A look at why it slowed down and four lessons from 15 years in permitting.</p></div>
+        <div class="article-card-footer"><span class="ac-read-time">3 min read</span><a href="article-fibre-boom-wayleave-lessons.html" class="ac-link">Read article <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      </div>
 
       <!-- ARTICLE CARD: ICASA Rapid Deployment -->
       <div class="article-card">
